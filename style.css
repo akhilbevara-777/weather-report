@@ -1,0 +1,32 @@
+#report{
+    display: flex;
+    margin: 0;
+    flex-direction: column;
+    align-items: center;
+}
+#city{
+    border-radius: 5px;
+    margin: 10px;
+   text-shadow: none;
+    text-decoration-color: rgb(72, 40, 90);
+    font-size: 1rem;
+}
+button{
+    background-color: orange;
+    font-size: 1rem;
+    
+}
+p
+{
+    padding: 15px
+}
+#weat{
+    border-radius: 20px;
+    background-color: rgb(155, 181, 117);
+    text-align: center;
+    width: 250px;
+    height: 380px;
+    margin: 70px;
+
+    padding: 10px;
+}
